@@ -1,0 +1,8 @@
+{
+  "name": "Remix BILLING SNDGR.CO",
+  "description": "Aplikasi billing localhost untuk pelanggan internet lengkap dengan cetak struk, dashboard keuangan, dan pengingat pembayaran otomatis via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
